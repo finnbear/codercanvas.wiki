@@ -1,0 +1,6 @@
+##PING
+`PING`
+##GET
+`GET X Y`
+##SET
+`SEt X Y RGB`
