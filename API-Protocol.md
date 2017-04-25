@@ -1,6 +1,6 @@
-##PING
+## PING
 `PING`
-##GET
+## GET
 `GET X Y`
-##SET
-`SEt X Y RGB`
+## SET
+`SET X Y RGB`
