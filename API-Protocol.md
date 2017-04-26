@@ -1,6 +1,6 @@
 ## PING\\n
 `PING`
 ## GET
-`GET X Y\\n`
+`GET X Y\n`
 ## SET
-`SET X Y RGB\\n`
+`SET X Y RGB\n`
