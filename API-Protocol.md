@@ -1,5 +1,5 @@
 ## PING\\n
-`PING`
+`PING\n`
 ## GET
 `GET X Y\n`
 ## SET
